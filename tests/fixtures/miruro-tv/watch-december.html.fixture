@@ -1,0 +1,11 @@
+<section class="watch-stage" aria-label="Anime details">
+  <div class="watch-now-row watch-now-row-playback">
+    <div class="watch-title-details">
+      <a class="watch-show-cover"><img alt="" src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21-ELSYx3yMPcKM.jpg"></a>
+      <div class="watch-show-info">
+        <div class="watch-heading"><h1 class="watch-show-title">1110 · <span>Survive! Deadly Combat with the Strongest Form of Humanity!</span></h1></div>
+        <div class="watch-subheading"><a class="watch-anime-title">ONE PIECE</a></div>
+      </div>
+    </div>
+  </div>
+</section>

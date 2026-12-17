@@ -19,9 +19,20 @@ export const miruroV2Strategy: AnimeSite = {
 		) as HTMLImageElement;
 
 		const title = titleElement?.textContent?.trim();
-		const episode = episodeElement?.textContent?.trim();
-		const episodeName = episodeNameElement?.textContent?.trim();
-		const coverUrl = imageElement?.src;
+		const heading = document.querySelector(".watch-show-title");
+		const headingMatch = heading?.textContent
+			?.trim()
+			.match(/^(\d+(?:\.\d+)?)\s*·\s*(.*)$/s);
+		const episode = headingMatch
+			? `Episode ${headingMatch[1]}`
+			: episodeElement?.textContent?.trim();
+		const episodeName = headingMatch
+			? headingMatch[2]?.trim()
+			: episodeNameElement?.textContent?.trim();
+		const coverUrl =
+			document.querySelector<HTMLImageElement>(
+				'[aria-label="Anime details"] .watch-show-cover img',
+			)?.src ?? imageElement?.src;
 
 		return {
 			title: title ?? null,
